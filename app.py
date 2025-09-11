@@ -20,3 +20,4 @@ def ping_db():
         return jsonify({"status": "ok", "message": "Conexión a la base de datos exitosa ✅"})
     except OperationalError as e:
         return jsonify({"status": "error", "message": str(e)}), 500
+# No se necesita app.run() en producción
